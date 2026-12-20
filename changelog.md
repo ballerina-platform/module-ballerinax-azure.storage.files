@@ -9,6 +9,7 @@ This file documents all notable changes to the Ballerina Azure Files package. Th
 ### Changed
 
 - [Update jackson to 2.18.11 to fix known vulnerabilities](https://github.com/ballerina-platform/ballerina-library/issues/9645)
+- [Refresh `Dependencies.toml` to the latest patch versions of the Ballerina standard library dependencies](https://github.com/ballerina-platform/ballerina-library/issues/9645)
 
 ## [1.2.0] - 2026-10-19
 
