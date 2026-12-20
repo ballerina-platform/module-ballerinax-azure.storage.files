@@ -4,13 +4,21 @@ This file documents all notable changes to the Ballerina Azure Files package. Th
 
 ## [Unreleased]
 
+## [1.2.1] - 2026-11-27
+
+### Changed
+
+- [Update jackson to 2.18.11 to fix known vulnerabilities](https://github.com/ballerina-platform/ballerina-library/issues/9645)
+- [Refresh `Dependencies.toml` to the latest patch versions of the Ballerina standard library dependencies](https://github.com/ballerina-platform/ballerina-library/issues/9645)
+
+## [1.2.0] - 2026-10-19
+
 ### Changed
 
 - [[#2804] Shorten the module summary so it is not truncated in the WSO2 Integrator connector view](https://github.com/wso2/product-integrator/issues/2804)
 - Updated the minimum required Ballerina distribution to 2201.14.0 (Swan Lake Update 14) with Java 25 support
 - Updated Netty to 4.2.18.Final, replacing the `netty-codec` artifact with `netty-codec-base` and adding `netty-codec-compression` ([#9152](https://github.com/ballerina-platform/ballerina-library/issues/9152))
 - Updated Reactor Netty to 1.3.7, reactor-core to 3.8.7 and netty-tcnative-classes to 2.0.84.Final
-- [Refresh `Dependencies.toml` to the latest patch versions of the Ballerina standard library dependencies](https://github.com/ballerina-platform/ballerina-library/issues/9645)
 
 ## [1.1.0] - 2026-10-14
 
